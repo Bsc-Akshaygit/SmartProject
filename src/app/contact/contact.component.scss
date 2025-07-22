@@ -1,0 +1,106 @@
+.contact {
+  width: 100%;
+  background-color: #eaf6ff;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.contacts {
+  text-transform: uppercase;
+  margin: auto;
+  width: 110px;
+  padding: 10px;
+  border-radius: 20px;
+  border: none;
+  font-size: 15px;
+  font-weight: 700;
+  background-color: #f0f4f8;
+  color: #e1da4d;
+}
+
+.three {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 40px;
+  gap: 20px;
+}
+
+.box {
+  width: 300px;
+  background-color: #fff;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.three .box p{
+  padding: 15px;
+}
+
+.three .box:hover{
+  box-shadow: 6px 6px 12px #e0a800;
+}
+
+.box i {
+  color: #e1da4d;
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.form-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-container:hover{
+  box-shadow: 6px 6px 12px #e1da4d;
+}
+.form-row {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+}
+
+.form-row input {
+  flex: 1;
+}
+
+form input,
+form textarea {
+  padding: 12px 15px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 16px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.submit-btn {
+  text-align: center;
+}
+
+.submit-btn button {
+  padding: 10px 25px;
+  background-color: #f4b400;
+  color: #000;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.submit-btn button:hover {
+  background-color: #e0a800;
+}

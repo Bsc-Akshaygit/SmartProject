@@ -1,0 +1,26 @@
+.top-bar {
+  background-color: #007bff;
+  color: white;
+  padding: 5px 20px;
+  font-size: 15px;
+}
+
+.top-bar .header {
+  display: flex;
+  justify-content: space-between; /* Better spacing on desktop */
+  align-items: center;
+  flex-wrap: wrap; /* Allow wrapping on small screens */
+  gap: 10px;
+}
+
+@media (max-width: 600px) {
+  .top-bar {
+    font-size: 13px; /* Slightly smaller font */
+    padding: 10px;
+  }
+
+  .top-bar .header {
+    flex-direction: column; /* Stack items vertically on small screens */
+    align-items: flex-start;
+  }
+}

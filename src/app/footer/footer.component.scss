@@ -1,0 +1,40 @@
+.footer{
+    text-align: center;
+    width: 100%;
+    height: auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    align-items: baseline;
+}
+#unique{
+    text-align: start;
+}
+.footer .fourbox{
+    width: 270px;
+    height: auto;
+    margin: 10px;
+}
+.footer .fourbox p{
+    padding: 10px;
+}
+#unique ul li{
+    padding: 5px;
+}
+#second ul li{
+    padding: 5px;
+}
+i{
+    font-size: 27px;
+}
+i:hover{
+    cursor: pointer;
+    color: rgb(155, 155, 243);
+}
+.copy{
+    text-align: center;
+    width: 100%;
+    height: auto;
+    padding: 30px;
+    background-color: #eaf6ff;
+}
