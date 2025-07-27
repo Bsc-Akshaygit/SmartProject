@@ -8,10 +8,11 @@ import { ServicesComponent } from "./services/services.component";
 import { CareerComponent } from "./career/career.component";
 import { ContactComponent } from "./contact/contact.component";
 import { FooterComponent } from "./footer/footer.component";
+import { PortfolioComponent } from "./portfolio/portfolio.component";
 
 @Component({
   selector: "app-root",
-  imports: [RouterOutlet, HeaderComponent, NavigationbarComponent, HomeComponent, ServicesComponent, AboutComponent, CareerComponent, ContactComponent,FooterComponent],
+  imports: [RouterOutlet,HeaderComponent, NavigationbarComponent, HomeComponent, ServicesComponent, AboutComponent, CareerComponent, ContactComponent,FooterComponent,PortfolioComponent],
   templateUrl: "./app.component.html",
   styleUrl: "./app.component.scss",
 })
