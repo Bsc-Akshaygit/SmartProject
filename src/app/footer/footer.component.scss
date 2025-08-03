@@ -21,6 +21,13 @@
 #unique ul li{
     padding: 5px;
 }
+#unique ul li a{
+  text-decoration: none;
+  color: black;
+}
+#second ul li:hover{
+  cursor: pointer;
+}
 #second ul li{
     padding: 5px;
 }
@@ -37,4 +44,55 @@ i:hover{
     height: auto;
     padding: 30px;
     background-color: #eaf6ff;
+}
+/* Tablets: 2 columns */
+@media (max-width: 992px) {
+  .footer {
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    gap: 30px;
+  }
+
+  .footer .fourbox {
+    width: 45%;
+    margin: 15px auto;
+    text-align: start;
+  }
+
+  #unique,
+  #second {
+    text-align: start;
+  }
+}
+
+/* Phones: 1 column */
+@media (max-width: 576px) {
+  .footer {
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 10px;
+    gap: 20px;
+  }
+
+  .footer .fourbox {
+    width: 100%;
+    max-width: 90%;
+    margin: 10px 0;
+    text-align: start;
+  }
+
+  .footer .fourbox h2,
+  .footer .fourbox h3 {
+    margin-left: 0 !important;
+  }
+
+  .footer .fourbox p,
+  .footer .fourbox ul li {
+    font-size: 14px;
+  }
+
+  .footer i {
+    font-size: 22px;
+    padding: 8px;
+  }
 }

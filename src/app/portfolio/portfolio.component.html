@@ -3,13 +3,13 @@
   <h1 style="padding: 12px;">Check Our <b style="color: #dad239;"> Portfolio </b></h1>
 
   <ul class="flex">
-    <li>All </li>
-    <li (click)="GeoWf()">Geo Welding Fixture</li>
-    <li (click)="Gripper()">Gripper</li>
-    <li (click)="GWHandling()">Geo Welding Fixture</li>
-    <li (click)="RWFixture()">Respot Welding Fixture</li>
-    <li (click)="RALine()">Radiator Assembly Line</li>
-    <li (click)="PCGauges()">Panel Checker and Gauges</li>
+    <li (click)="All()" id="all">All </li>
+    <li (click)="GeoWf()" id="gwf">Geo Welding Fixture</li>
+    <li (click)="Gripper()" id="gri">Gripper</li>
+    <li (click)="GWHandling()" id="gwfi">Geo Welding Fixture</li>
+    <li (click)="RWFixture()" id="rwf">Respot Welding Fixture</li>
+    <li (click)="RALine()" id="ral">Radiator Assembly Line</li>
+    <li (click)="PCGauges()" id="pcg">Panel Checker and Gauges</li>
   </ul>
   <div class="images">
     <div class="box" *ngIf="GeoWF"><img src="Geo welding Fixture.1.png" alt="default_image">

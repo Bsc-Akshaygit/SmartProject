@@ -1,67 +1,100 @@
-import { Component, OnInit } from '@angular/core';
-import { NgIf } from '@angular/common';
+import { Component, Inject, PLATFORM_ID, AfterViewInit } from '@angular/core';
+import { isPlatformBrowser, NgIf } from '@angular/common';
 
 @Component({
   selector: 'app-portfolio',
   standalone: true,
-  imports:[NgIf],
+  imports: [NgIf],
   templateUrl: './portfolio.component.html',
-  styleUrls: ['./portfolio.component.scss']  
+  styleUrls: ['./portfolio.component.scss']
 })
-export class PortfolioComponent  {
-  GeoWF=false
-  gripper=false
-  GWH=false
-  RWF=false
-  RAL=false
-  PCG=false
-  GeoWf(){
-  this.GeoWF=true
-  this.gripper=false
-  this.GWH=false
-  this.RWF=false
-  this.RAL=false
-  this.PCG=false
+export class PortfolioComponent implements AfterViewInit {
+  GeoWF = true;
+  gripper = true;
+  GWH = true;
+  RWF = true;
+  RAL = true;
+  PCG = true;
+
+  constructor(@Inject(PLATFORM_ID) private platformId: Object) {}
+
+  ngAfterViewInit(): void {
+    if (isPlatformBrowser(this.platformId)) {
+      // Highlight "All" button on initial load (safe on browser only)
+      const allButton = document.getElementById("all");
+      if (allButton) {
+        allButton.style.backgroundColor = "#dbd33c";
+      }
+    }
   }
-  Gripper(){
-    this.gripper=true
-    this.GeoWF=false
-    this.GWH=false
-    this.RWF=false
-    this.RAL=false
-    this.PCG=false
+
+  GeoWf() {
+    this.setVisible("GeoWF");
+    this.highlightBtn("gwf");
   }
-  GWHandling(){
-    this.GWH=true
-    this.RWF=false
-    this.RAL=false
-    this.PCG=false
-    this.GeoWF=false
-  this.gripper=false
+
+  Gripper() {
+    this.setVisible("gripper");
+    this.highlightBtn("gri");
   }
-  RWFixture(){
-    this.RWF=true
-    this.RAL=false
-    this.PCG=false
-    this.GeoWF=false
-    this.gripper=false
-    this.GWH=false
+
+  GWHandling() {
+    this.setVisible("GWH");
+    this.highlightBtn("gwfi");
   }
-  RALine(){
-    this.RAL=true
-    this.PCG=false
-    this.GeoWF=false
-    this.gripper=false
-    this.GWH=false
-    this.RWF=false
+
+  RWFixture() {
+    this.setVisible("RWF");
+    this.highlightBtn("rwf");
   }
-  PCGauges(){
-  this.PCG=true
-  this.GeoWF=false
-  this.gripper=false
-  this.GWH=false
-  this.RWF=false
-  this.RAL=false
+
+  RALine() {
+    this.setVisible("RAL");
+    this.highlightBtn("ral");
+  }
+
+  PCGauges() {
+    this.setVisible("PCG");
+    this.highlightBtn("pcg");
+  }
+
+  All() {
+    this.GeoWF = true;
+    this.gripper = true;
+    this.GWH = true;
+    this.RWF = true;
+    this.RAL = true;
+    this.PCG = true;
+    this.resetButtonStyles();
+    this.highlightBtn("all");
+  }
+
+  private setVisible(visibleId: string) {
+    this.GeoWF = visibleId === "GeoWF";
+    this.gripper = visibleId === "gripper";
+    this.GWH = visibleId === "GWH";
+    this.RWF = visibleId === "RWF";
+    this.RAL = visibleId === "RAL";
+    this.PCG = visibleId === "PCG";
+    this.resetButtonStyles();
+  }
+
+  private highlightBtn(id: string) {
+    if (isPlatformBrowser(this.platformId)) {
+      const element = document.getElementById(id);
+      if (element) {
+        element.style.backgroundColor = "#dbd33c";
+      }
+    }
+  }
+
+  private resetButtonStyles() {
+    if (isPlatformBrowser(this.platformId)) {
+      const ids = ["all", "gwf", "gri", "gwfi", "rwf", "ral", "pcg"];
+      ids.forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.style.backgroundColor = "white";
+      });
+    }
   }
 }
-
