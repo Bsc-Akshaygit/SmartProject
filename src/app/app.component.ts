@@ -1,6 +1,5 @@
 import { Component } from "@angular/core";
-import { RouterLink, RouterOutlet } from "@angular/router";
-import { HeaderComponent } from "./header/header.component";
+import { RouterOutlet } from "@angular/router";
 import {NavigationbarComponent} from "./navigationbar/navigationbar.component"
 import { HomeComponent } from "./home/home.component";
 import { AboutComponent } from "./about/about.component";
@@ -12,7 +11,7 @@ import { PortfolioComponent } from "./portfolio/portfolio.component";
 
 @Component({
   selector: "app-root",
-  imports: [RouterOutlet,HeaderComponent, NavigationbarComponent, HomeComponent, ServicesComponent, AboutComponent, CareerComponent, ContactComponent,FooterComponent,PortfolioComponent],
+  imports: [RouterOutlet, NavigationbarComponent, HomeComponent, ServicesComponent, AboutComponent, CareerComponent, ContactComponent,FooterComponent,PortfolioComponent],
   templateUrl: "./app.component.html",
   styleUrl: "./app.component.scss",
 })

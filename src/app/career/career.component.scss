@@ -5,10 +5,6 @@
   font-family: sans-serif;
 }
 
-body {
-  background-color: #f0f4f8;
-}
-
 .carrer {
   width: 100%;
   padding: 20px;
@@ -135,4 +131,73 @@ body {
 
 .form button:hover {
   background-color: #e6b000;
+}
+/* Tablet: Stack twobox items vertically and adjust form padding */
+@media (max-width: 992px) {
+  .twobox {
+    flex-direction: column;
+    padding: 20px;
+    gap: 20px;
+  }
+
+  .box {
+    width: 90%;
+    height: auto;
+    padding: 25px;
+    margin-bottom: 20px;
+  }
+
+  .carrer .form {
+    padding: 30px;
+  }
+}
+
+/* Mobile: Reduce padding, font sizes, and field spacing */
+@media (max-width: 576px) {
+  .carrer h1 {
+    font-size: 20px;
+  }
+
+  .carrer p {
+    font-size: 16px;
+    padding: 10px;
+  }
+
+  .btn {
+    font-size: 14px;
+    padding: 8px;
+    width: 100px;
+  }
+
+  .twobox {
+    padding: 15px;
+  }
+
+  .box {
+    width: 100%;
+    padding: 20px;
+  }
+
+  .carrer .form {
+    padding: 20px;
+  }
+
+  .form h1 {
+    font-size: 20px;
+  }
+
+  .form p {
+    font-size: 14px;
+  }
+
+  .form input,
+  .form textarea {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .form button {
+    font-size: 15px;
+    padding: 12px;
+  }
 }

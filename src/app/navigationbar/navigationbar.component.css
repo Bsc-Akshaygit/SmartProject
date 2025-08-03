@@ -1,70 +1,74 @@
+/* 
 .navbar {
-  display: flex;
-  justify-content: space-between;
+  display: grid;
+  grid-template-columns: auto 19fr;
   align-items: center;
-  padding: 0 20px;
-  height: auto;
-  flex-wrap: wrap;
+  padding: 10px 40px;
+  width: 100%;
+  box-sizing: border-box;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: white; 
+  border-bottom: 1px solid #ccc; 
 }
+
 
 .navbar .logo img {
   max-width: 100px;
   height: auto;
 }
 
-.navbar ul {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  margin: 0;
-  padding: 0;
-}
 
-.navbar ul li {
+.nav-links ul {
+  display: grid;
+  grid-auto-flow: column;
+  justify-content: end;
+  gap: 30px;
   list-style: none;
-  padding: 10px 15px;
+  padding: 0;
+  margin: 0;
 }
 
-.navbar ul li a {
-  color: black;
+
+.nav-links ul li a {
   text-decoration: none;
+  color: black;
   font-size: 18px;
-}
-
-.navbar ul li a:hover {
-  color: orange;
-  cursor: pointer;
-  font-size: 22px;
   transition: 0.3s;
 }
 
-/* RESPONSIVE */
+
+.nav-links ul li a:hover {
+  color: orange;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+
 @media (max-width: 768px) {
   .navbar {
-    flex-direction: column;
-    align-items: flex-start;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto;
+    padding: 20px;
   }
 
-  .navbar ul {
-    flex-direction: column;
-    width: 100%;
+  .logo {
+    margin-bottom: 10px;
+    justify-self: start;
   }
 
-  .navbar ul li {
-    padding: 10px 20px;
-    width: 100%;
+  .nav-links ul {
+    grid-auto-flow: row;
+    gap: 10px;
+    justify-content: start;
   }
 
-  .navbar ul li a {
+  .nav-links ul li a {
     font-size: 16px;
   }
 
-  .navbar ul li a:hover {
+  .nav-links ul li a:hover {
     font-size: 18px;
   }
-
-  .navbar .logo {
-    padding-left: 20px;
-    margin-bottom: 10px;
-  }
-}
+} */
